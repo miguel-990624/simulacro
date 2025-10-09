@@ -36,7 +36,7 @@ User.init(
             allowNull: false
         },
         password: {
-            type: DataTypes.STRING(20),
+            type: DataTypes.TEXT,
             allowNull: false
         },
         role: {
